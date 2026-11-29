@@ -36,6 +36,12 @@ To use your own photos, commit them to `assets/img/` with the same names (`hero-
 
 Team portraits: replace the `<div class="portrait">` placeholder with `<img src="assets/img/team-wallace.jpg" alt="Wallace, CEO">` (same for the others). Use one photographer, the same background and the same light for all four.
 
+## Draft mode (current)
+
+The site is a draft. Every page has `<meta name="robots" content="noindex, nofollow">` and `robots.txt` blocks all crawlers, so nothing gets indexed while it lives on a test link.
+
+At launch: delete the noindex line from every page (search for `DRAFT`) and replace `robots.txt` with `robots.launch.txt`.
+
 ## Deploy
 
 Pushing to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml`. One time setup: repo Settings, Pages, Source: **GitHub Actions**.
