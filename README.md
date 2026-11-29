@@ -66,4 +66,4 @@ Search the repo for `[` to find every placeholder:
 - LinkedIn, JCTrans and OLO profile URLs in the schema (`sameAs`)
 - Street addresses for each office in the schema
 - `assets/og-image.png` (1200 × 630 social share image)
-- Confirm the commitments in the FOB agents section: no contact with the agent's consignee, itemised origin charges, pre-alert contents, agency agreement terms
+- Confirm the commitments in the Why us section: itemised origin charges, pre-alert contents, agency agreement terms
