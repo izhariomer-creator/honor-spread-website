@@ -13,7 +13,7 @@ Plain HTML, CSS and a little JavaScript. No framework, no build step, no Google 
 | `/lanes/shenzhen-to-rotterdam/` | Lane page template. Copy it for each POL and POD pair |
 | `/tools/` | Tools hub |
 | `/tools/cbm-calculator/` | CBM, W/M, air chargeable weight and container fit |
-| `/tools/transit-times/` | Transit time finder, data in `assets/data/transit-times.json` |
+| `/tools/container-guide/` | 20GP, 40GP, 40HQ sizes, weights and pallets |
 | `/tools/incoterms/` | Incoterms 2020 cost and risk table, FOB China explained |
 | `/tools/fob-checklist/` | Shipment booking checklist (saves ticks, print, email) |
 
@@ -57,7 +57,6 @@ For production:
 
 Search the repo for `[` to find every placeholder:
 
-- Transit days and weekly sailings per lane (`[XX]`, `[X]`), also in `assets/data/transit-times.json`
 - WhatsApp number (all `wa.me/[number]` links)
 - Rate reply time and factory contact time (`[X] working hours`)
 - Surnames, one line bios, photos and LinkedIn links for the team

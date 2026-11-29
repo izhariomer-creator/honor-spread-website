@@ -16,6 +16,6 @@ Key facts:
 
 ## Tools
 - [CBM and container calculator](https://www.honors-logistics.com/tools/cbm-calculator/)
-- [Transit times from China](https://www.honors-logistics.com/tools/transit-times/)
+- [Container guide: 20GP, 40GP, 40HQ](https://www.honors-logistics.com/tools/container-guide/)
 - [Incoterms 2020: who pays what](https://www.honors-logistics.com/tools/incoterms/)
 - [Shipment booking checklist](https://www.honors-logistics.com/tools/fob-checklist/)
