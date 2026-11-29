@@ -1,6 +1,6 @@
 # Honor Spread Global Logistics website
 
-Static website for Honor Spread Global Logistics Co., Ltd. (嘉裕运通国际物流有限公司). The English site is written for FOB agents and the Chinese site for Chinese exporters. Design is built on the Canopi Logistics design system: Sora and Manrope, petrol ink, amber signal, plus a vermilion 信誉 seal.
+Static website for Honor Spread Global Logistics Co., Ltd. (嘉裕运通国际物流有限公司). The English site is written for overseas forwarders, importers and shippers and the Chinese site for Chinese exporters. Design is built on the Canopi Logistics design system: Sora and Manrope, petrol ink, amber signal, plus a vermilion 信誉 seal.
 
 Plain HTML, CSS and a little JavaScript. No framework, no build step, no Google services, so it loads in mainland China and every page is readable by search engines and AI crawlers without running JavaScript.
 
@@ -15,7 +15,7 @@ Plain HTML, CSS and a little JavaScript. No framework, no build step, no Google 
 | `/tools/cbm-calculator/` | CBM, W/M, air chargeable weight and container fit |
 | `/tools/transit-times/` | Transit time finder, data in `assets/data/transit-times.json` |
 | `/tools/incoterms/` | Incoterms 2020 cost and risk table, FOB China explained |
-| `/tools/fob-checklist/` | FOB nomination checklist (saves ticks, print, email) |
+| `/tools/fob-checklist/` | Shipment booking checklist (saves ticks, print, email) |
 
 ## SEO and AI visibility already built in
 
@@ -58,6 +58,7 @@ For production:
 Search the repo for `[` to find every placeholder:
 
 - Transit days and weekly sailings per lane (`[XX]`, `[X]`), also in `assets/data/transit-times.json`
+- WhatsApp number (all `wa.me/[number]` links)
 - Rate reply time and factory contact time (`[X] working hours`)
 - Surnames, one line bios, photos and LinkedIn links for the team
 - UK and South Africa office contacts

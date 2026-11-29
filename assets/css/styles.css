@@ -305,3 +305,10 @@ table.inco .hl{outline:2px solid var(--signal);outline-offset:-2px}
   .wrap{padding:0 20px}
   .sec{padding:72px 0}
 }
+
+/* WhatsApp 24/7 floating button */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:10px;background:#1FA855;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 12px 30px rgba(3,15,18,.45)}
+.wa-float:hover{background:#178C46;color:#fff}
+.wa-float svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6}
+@media (max-width:640px){.wa-float span{display:none}.wa-float{padding:14px}}
+@media print{.wa-float{display:none}}
