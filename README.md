@@ -57,7 +57,7 @@ For production:
 
 Search the repo for `[` to find every placeholder:
 
-- WhatsApp number (all `wa.me/[number]` links)
+- Confirm the WhatsApp 24/7 number (currently Margaret: +86 138 2365 0692)
 - Rate reply time and factory contact time (`[X] working hours`)
 - Surnames, one line bios, photos and LinkedIn links for the team
 - UK and South Africa office contacts
