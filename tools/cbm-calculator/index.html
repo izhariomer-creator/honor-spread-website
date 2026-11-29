@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBM Calculator and Container Fit for Shipments from China | Honor Spread</title>
+<meta name="description" content="Calculate CBM, LCL freight tons, air chargeable weight and container fit for 20GP, 40GP and 40HQ. Free tool from Honor Spread.">
+<link rel="canonical" href="https://www.honors-logistics.com/tools/cbm-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CBM Calculator and Container Fit for Shipments from China | Honor Spread">
+<meta property="og:description" content="Calculate CBM, LCL freight tons, air chargeable weight and container fit for 20GP, 40GP and 40HQ. Free tool from Honor Spread.">
+<meta property="og:url" content="https://www.honors-logistics.com/tools/cbm-calculator/">
+<meta name="theme-color" content="#0A262C">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "CBM and container calculator",
+   "url": "https://www.honors-logistics.com/tools/cbm-calculator/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Any",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "provider": {
+    "@id": "https://www.honors-logistics.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.honors-logistics.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tools",
+     "item": "https://www.honors-logistics.com/tools/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "CBM and container calculator",
+     "item": "https://www.honors-logistics.com/tools/cbm-calculator/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../" aria-label="Honor Spread home"><span class="brand-mark" aria-hidden="true">H</span><span class="brand-name"><b>HONOR SPREAD</b><small>嘉裕运通 · GLOBAL LOGISTICS</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="../../#agents">For FOB agents</a><a href="../../#lanes">Trade lanes</a><a href="../../#services">Services</a><a href="../../tools/">Tools</a><a href="../../#about">About us</a></nav>
+    <div class="head-actions"><a class="btn btn-gold btn-sm" href="../../#quote">Get a rate</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Tools</a></li><li aria-current="page">CBM calculator</li></ol></nav>
+<h1>CBM and container calculator</h1>
+<p class="muted" style="margin:0;font-size:18px;max-width:760px">Add your cartons. We show total volume, weight, LCL freight tons, air chargeable weight and how full each container would be.</p>
+</div></section>
+<div class="page-body"><div class="wrap"><div class="page-main">
+<section class="tool-box" id="cbm" aria-label="Calculator">
+<div class="tool-table" role="table" aria-label="Carton lines">
+<div class="tool-row tool-head" role="row"><span role="columnheader">Length cm</span><span role="columnheader">Width cm</span><span role="columnheader">Height cm</span><span role="columnheader">Kg per carton</span><span role="columnheader">Cartons</span><span role="columnheader"><span class="sr">Remove</span></span></div>
+<div id="cbm-lines"></div>
+</div>
+<div class="tool-actions"><button type="button" class="btn btn-line btn-sm dark" id="cbm-add">+ Add a line</button><button type="button" class="btn btn-line btn-sm dark" id="cbm-reset">Reset</button></div>
+<div class="results" aria-live="polite">
+<div><small>TOTAL VOLUME</small><b id="r-cbm">0.000 cbm</b></div>
+<div><small>GROSS WEIGHT</small><b id="r-kg">0 kg</b></div>
+<div><small>LCL FREIGHT TONS (W/M)</small><b id="r-wm">0.00</b><span>Greater of cbm and tonnes (1,000 kg)</span></div>
+<div><small>AIR CHARGEABLE WEIGHT</small><b id="r-air">0 kg</b><span>Greater of actual and volume weight (L×W×H ÷ 6,000)</span></div>
+</div>
+<h2 style="margin-top:28px">Container fit</h2>
+<div class="fit" id="fit"></div>
+<p class="note">Usable volume and payload are typical planning figures, not limits. Actual loadability depends on carton sizes, stacking, road weight limits and carrier rules. Ask us to confirm before booking.</p>
+</section>
+<section class="faq">
+<h2>Common questions</h2>
+<details><summary>How do I calculate CBM?</summary><p>Length × width × height in metres for one carton, multiplied by the number of cartons. A 60 × 40 × 50 cm carton is 0.12 cbm.</p></details>
+<details><summary>What is a freight ton (W/M) for LCL?</summary><p>LCL is charged on whichever is greater: the volume in cbm or the weight in tonnes. 3 cbm weighing 1,800 kg is charged as 3 freight tons.</p></details>
+<details><summary>When does LCL stop making sense?</summary><p>As a rule of thumb, from about 13 to 15 cbm a 20GP is often cheaper than LCL. Send us the details and we will compare both.</p></details>
+</section>
+</div>
+<aside class="side"><div class="side-box"><b>Ready to ship it?</b><span class="muted" style="font-size:15px">Send the result with POL and POD and we come back with origin charges and ocean rate.</span><a class="btn btn-gold" href="../../#quote">Get a rate</a></div></aside>
+</div></div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-bot"><span>© 2026 Honor Spread Global Logistics Co., Ltd.</span><span><a href="../../tools/">Tools</a> · 粤ICP备[XXXXXXXX]号</span></div>
+</footer>
+<script src="../../assets/js/tools.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Photos are reused from canopilog.com (same group). They are pulled in at
+      # build time, so they always match the Canopi originals. To use your own
+      # photos instead, commit them to assets/img/ with the same file names;
+      # committed files are never overwritten.
+      - name: Fetch photos from canopilog.com
+        run: |
+          mkdir -p assets/img
+          while read -r name url; do
+            [ -z "$name" ] && continue
+            if [ ! -s "assets/img/$name" ]; then
+              curl -fsSL --retry 3 "$url" -o "assets/img/$name" || echo "Could not fetch $name"
+            fi
+          done < assets/img/sources.txt
+          ls -la assets/img
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
